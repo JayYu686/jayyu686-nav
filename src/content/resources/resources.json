@@ -3188,7 +3188,7 @@
         "title": "资料星球",
         "title_en": "Resource Planet",
         "url": "https://resources.packscena.com/",
-        "summary": "中文学习与创作资料目录，支持按分类、主题和关键词检索；资料通过夸克网盘领取。",
+        "summary": "中文学习与创作资料目录，支持按分类、主题和关键词检索；具体条目可跳转夸克或百度网盘领取。",
         "summary_en": "A Chinese-language learning and creative resource catalog with category and keyword browsing; resources are available through Quark cloud links.",
         "category": "资源",
         "subcategory": "资源导航",
